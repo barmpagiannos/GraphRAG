@@ -1,0 +1,31 @@
+# Περιβάλλον & Μυστικά (API keys)
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Python cache & προσωρινά
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Τοπικές βάσεις, ενδιάμεσα δεδομένα & cache GraphRAG
+chroma_db/
+graph_data/
+lib/
+*.log
+
+# Ρυθμίσεις Streamlit & IDE
+.streamlit/
+.vscode/
+.idea/
+
+# Αρχεία λειτουργικού & προσωρινά lock αρχεία του Word (τα .docx παρακολουθούνται κανονικά)
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx

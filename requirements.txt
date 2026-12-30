@@ -1,0 +1,15 @@
+# Μάθημα 1: Σύνδεση με Gemini API, φόρτωση .env & Structured Outputs (Pydantic)
+google-genai
+python-dotenv
+pydantic
+
+# Μάθημα 2: Έξυπνη ανάγνωση PDF σε Markdown
+pymupdf4llm
+
+# Μάθημα 3: Τοπικός γράφος γνώσης, διαδραστική οπτικοποίηση & Vector DB
+networkx
+pyvis
+chromadb
+
+# Μάθημα 7: Οπτικό περιβάλλον (Web UI σε localhost)
+streamlit
